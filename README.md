@@ -6,6 +6,9 @@ Dự án xây dựng quy trình ETL và dashboard Excel (Power Query → Power P
 
 Dữ liệu gồm 99,441 đơn hàng giai đoạn 2016-09 → 2018-08, được làm sạch bằng Power Query, mô hình hóa thành Data Model nhiều bảng và trực quan hóa thành dashboard. Kết quả nổi bật: chỉ 6.8% đơn giao trễ nhưng khi trễ trên 7 ngày, điểm review trung bình giảm từ 4.29 xuống 1.70; bang RJ trễ 12.1% so với 4.5% của SP.
 
+VIDEO_DEMO
+
+
 ### Mục lục
 
 - [2. Business Context & Core Problem](#2-business-context--core-problem)
@@ -41,7 +44,7 @@ Dự án này được xây dựng để trả lời 3 câu hỏi kinh doanh c�
 | Thuộc tính | Chi tiết |
 |---|---|
 | Nguồn | Olist Brazilian E-Commerce Public Dataset (Kaggle), gồm 9 file CSV.  |
-| Số dòng | `orders`: 99,441 · `order_items`: 112,650 · `order_payments`: 103,886 · `order_reviews`: 99,224 · `customers`: 99,441 · `products`: 32,951 · `sellers`: 3,095 · `category_translation`: 71 · `geolocation`: [...] |
+| Số dòng | `orders`: 99,441 · `order_items`: 112,650 · `order_payments`: 103,886 · `order_reviews`: 99,224 · `customers`: 99,441 · `products`: 32,951 · `sellers`: 3,095 · `category_translation`: 71 · `geolocation`: [1,000,163] |
 | Số cột gốc | `orders`: 8 · `order_items`: 7 · `order_payments`: 5 · `order_reviews`: 7 · `customers`: 5 · `products`: 9 · `sellers`: 4 · `category_translation`: 2 · `geolocation`: 5 |
 | Phạm vi thời gian | 2016 – 2018 ( phạm vi phân tích 2016-09 → 2018-08 ) |
 | Các trường chính | `order_id`, `order_status`, `order_purchase_timestamp`, `order_delivered_customer_date`, `order_estimated_delivery_date`, `price`, `freight_value`, `product_category_name`, `customer_state`, `review_score` |
@@ -132,7 +135,7 @@ Dashboard gồm 1 trang (sheet `Dashboard`) với KPI Card, 5 biểu đồ và 4
 
 **Takeaways** 
 
-![Nhận xét dashboard](picture/dashboard_insights.png)
+![Nhận xét dashboard](picture/dashboard_takeaways.png)
 
 ---
 
@@ -143,7 +146,7 @@ Dashboard gồm 1 trang (sheet `Dashboard`) với KPI Card, 5 biểu đồ và 4
 - **Insight 3 — Phí ship là rào cản cạnh tranh ở hàng cồng kềnh hoặc giá thấp:** mức chung toàn sàn là 16.6% giá hàng, nhưng nhóm đầu bảng đạt 24–37% (`christmas_supplies` 36.5%, `signaling_and_security` 30.4%, `electronics` 29.5%, `food_drink` 29.4%, nhóm `furniture` 23.7–26.3%). Phí ship chiếm từ 1/4 đến hơn 1/3 giá bán.
 - **Insight 4 — Doanh thu tăng mạnh năm 2017 rồi đi ngang ở mức cao:** đỉnh 2017-11 đạt R$0.99M và 7.3K đơn (khả năng do Black Friday). Năm 2018 dao động R$0.83–0.98M/tháng, cao hơn hẳn 2017. Dữ liệu 2016 rất ít (tháng 2016-09 và 2016-12 chỉ có 1 đơn delivered, thiếu tháng 2016-11) nên không dùng để so sánh.
 - **Insight 5 — Doanh thu phân tán, không phụ thuộc một ngành:** top 10 category chiếm 63% GMV, ngành lớn nhất `health_beauty` chỉ 9.5% (R$1.23M), tiếp theo là `watches_gifts` (R$1.17M) và `bed_bath_table` (R$1.02M). Tỷ trọng tính trên GMV đã có category, loại nhóm `unknown` (khoảng R$0.18M).
-- **Insight 6 — Quy mô doanh thu không phải bài toán chính:** AOV R$137, 97.0% đơn đạt trạng thái delivered, và GMV ổn định ở mức R$0.8–1.0M/tháng từ 2018. Vấn đề nằm ở chi phí vận chuyển và nhóm đơn trễ.
+- **Insight 6 — Dữ liệu cho thấy vận hành là thứ  đáng ưu tiên xem xét:** AOV R$137, 97.0% đơn đạt trạng thái delivered, và GMV ổn định ở mức R$0.8–1.0M/tháng từ 2018. Vấn đề nằm ở chi phí vận chuyển và nhóm đơn trễ.
 
 ---
 
@@ -154,7 +157,7 @@ Dashboard gồm 1 trang (sheet `Dashboard`) với KPI Card, 5 biểu đồ và 4
 Trả lời 3 câu hỏi ở mục 2: \
 (1.) - Giao trễ ảnh hưởng nặng đến review, đặc biệt nhóm trễ trên 7 ngày. \
 (2.) - RJ là bang cần ưu tiên rà soát logistics. \
-(3.) - Doanh thu ổn định và phân tán theo ngành, nhưng phí ship chiếm tỷ trọng lớn ở nhóm nội thất, điện tử và hàng giá thấp. Điểm nghẽn của sàn vì vậy nằm ở vận hành (giao hàng, phí ship) hơn là quy mô doanh thu.
+(3.) - Doanh thu ổn định và phân tán theo ngành, nhưng phí ship chiếm tỷ trọng lớn ở nhóm nội thất, điện tử. Điểm nghẽn của sàn vì vậy nằm ở vận hành (giao hàng, phí ship) hơn là quy mô doanh thu.
 
 **Lưu ý về giới hạn dữ liệu:**
 
@@ -173,7 +176,7 @@ Trả lời 3 câu hỏi ở mục 2: \
   - Rà soát tuyến giao hàng đến RJ và theo dõi riêng nhóm đơn có nguy cơ trễ trên 7 ngày để chủ động thông báo hoặc bồi hoàn cho khách.
   - Thử nghiệm hỗ trợ phí ship (ngưỡng freeship, đồng giá) cho các category có freight / price trên 24%.
 - *Dài hạn:*
-  - Cải thiện năng lực kho và vận chuyển tại RJ, MG; xem lại cách tính ngày giao dự kiến để phản ánh đúng thực tế.
+  - Cải thiện năng lực kho và vận chuyển tại RJ; xem lại cách tính ngày giao dự kiến để phản ánh đúng thực tế.
   - Phân tích sâu theo seller, carrier và khoảng cách địa lý (dùng bảng `geolocation_agg`) để tìm nguyên nhân gốc của giao trễ.
   - Mở rộng phân tích sang lợi nhuận và hành vi khách hàng (khách quay lại, `customer_unique_id`) khi có thêm dữ liệu.
 
