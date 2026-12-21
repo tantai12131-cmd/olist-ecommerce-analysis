@@ -6,7 +6,11 @@ Dự án xây dựng quy trình ETL và dashboard Excel (Power Query → Power P
 
 Dữ liệu gồm 99,441 đơn hàng giai đoạn 2016-09 → 2018-08, được làm sạch bằng Power Query, mô hình hóa thành Data Model nhiều bảng và trực quan hóa thành dashboard. Kết quả nổi bật: chỉ 6.8% đơn giao trễ nhưng khi trễ trên 7 ngày, điểm review trung bình giảm từ 4.29 xuống 1.70; bang RJ trễ 12.1% so với 4.5% của SP.
 
-VIDEO_DEMO
+
+
+https://github.com/user-attachments/assets/87e2e255-933b-45a4-a7c3-4970ca62f0b2
+
+
 
 
 ### Mục lục
