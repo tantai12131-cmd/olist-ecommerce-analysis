@@ -145,11 +145,11 @@ Dashboard gồm 1 trang (sheet `Dashboard`) với KPI Card, 5 biểu đồ và 4
 
 ## 6. Insights
 
-- **Insight 1 — Giao trễ chỉ chiếm thiểu số nhưng phá hủy trải nghiệm khách hàng khi trễ nặng:** 93.2% đơn giao đúng hạn hoặc sớm, 6.8% trễ. Điểm review trung bình giảm theo mức trễ: 4.29 (đúng hạn/sớm) → 3.29 (trễ 1-3 ngày) → 2.11 (trễ 4-7 ngày) → 1.70 (trễ trên 7 ngày). Nhóm trễ trên 7 ngày chiếm 3.0% tổng đơn, tức khoảng 44% số đơn trễ. Đây là mối tương quan, chưa chứng minh nhân quả.
-- **Insight 2 — RJ là điểm nghẽn logistics lớn nhất:** SP chiếm 42% số đơn delivered (40,501 đơn) với tỷ lệ trễ chỉ 4.5%; RJ (12,350 đơn, 12.8%) trễ 12.1%, gấp khoảng 2.7 lần SP. MG (11,354 đơn, 11.8%) trễ 4.6%. Cần so sánh thêm khoảng cách người bán – khách hàng để tách yếu tố địa lý khỏi chất lượng vận chuyển.
-- **Insight 3 — Phí ship là rào cản cạnh tranh ở hàng cồng kềnh hoặc giá thấp:** mức chung toàn sàn là 16.6% giá hàng, nhưng nhóm đầu bảng đạt 24–37% (`christmas_supplies` 36.5%, `signaling_and_security` 30.4%, `electronics` 29.5%, `food_drink` 29.4%, nhóm `furniture` 23.7–26.3%). Phí ship chiếm từ 1/4 đến hơn 1/3 giá bán.
-- **Insight 4 — Doanh thu tăng mạnh năm 2017 rồi đi ngang ở mức cao:** đỉnh 2017-11 đạt R$0.99M và 7.3K đơn (khả năng do Black Friday). Năm 2018 dao động R$0.83–0.98M/tháng, cao hơn hẳn 2017. Dữ liệu 2016 rất ít (tháng 2016-09 và 2016-12 chỉ có 1 đơn delivered, thiếu tháng 2016-11) nên không dùng để so sánh.
-- **Insight 5 — Doanh thu phân tán, không phụ thuộc một ngành:** top 10 category chiếm 63% GMV, ngành lớn nhất `health_beauty` chỉ 9.5% (R$1.23M), tiếp theo là `watches_gifts` (R$1.17M) và `bed_bath_table` (R$1.02M). Tỷ trọng tính trên GMV đã có category, loại nhóm `unknown` (khoảng R$0.18M).
+- **Insight 1 — Giao trễ chỉ chiếm thiểu số nhưng làm review tụt mạnh:** 93.2% đơn giao đúng hạn hoặc sớm, 6.8% trễ. Điểm review trung bình giảm theo mức trễ: 4.29 (đúng hạn/sớm) → 3.29 (trễ 1-3 ngày) → 2.11 (trễ 4-7 ngày) → 1.70 (trễ trên 7 ngày). Nhóm trễ trên 7 ngày chiếm 3.0% tổng đơn, tức khoảng 44% số đơn trễ. Đây là mối tương quan, chưa chứng minh nhân quả.
+- **Insight 2 — RJ là điểm nghẽn logistics:** SP chiếm 42% số đơn delivered  với tỷ lệ trễ chỉ 4.5%; RJ (chiếm 12.8%) thì trễ 12.1%, gấp khoảng 2.7 lần SP. Cần so sánh thêm khoảng cách người bán – khách hàng để tách yếu tố địa lý khỏi chất lượng vận chuyển.
+- **Insight 3 — Phí ship cao ở hàng cồng kềnh:** mức chung toàn sàn là 16.6% giá hàng, nhưng nhóm đầu bảng đạt 24–37% (`christmas_supplies` 36.5%, `signaling_and_security` 30.4%, `electronics` 29.5%, `food_drink` 29.4%, nhóm `furniture` 23.7–26.3%). Phí ship chiếm từ 1/4 đến hơn 1/3 giá bán.
+- **Insight 4 — Doanh thu tăng mạnh năm 2017 rồi đi ngang ở mức cao:** đạt đỉnh 2017-11 với R$0.99M (khả năng do Black Friday). Năm 2018 dao động R$0.83–0.98M/tháng. Dữ liệu năm 2016 quá ít nên không dùng để so sánh.
+- **Insight 5 — Doanh thu phân tán, không phụ thuộc một ngành:** top 10 category chiếm 63% GMV, ngành lớn nhất là `health_beauty` chỉ 9.5% (R$1.23M).
 - **Insight 6 — Dữ liệu cho thấy vận hành là thứ  đáng ưu tiên xem xét:** AOV R$137, 97.0% đơn đạt trạng thái delivered, và GMV ổn định ở mức R$0.8–1.0M/tháng từ 2018. Vấn đề nằm ở chi phí vận chuyển và nhóm đơn trễ.
 
 ---
